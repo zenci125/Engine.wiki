@@ -2,6 +2,9 @@
 
 ### Применение
 Класс можно импортировать из ConfigClass: 
-'''python 
+'''python
+
 from ConfigClass import GameConfiguration
+
 '''
+
