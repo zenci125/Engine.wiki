@@ -2,7 +2,7 @@
 ***
 ### Применение
 
-Класс импортируется из BasicClasses
+Класс импортируется из BasicClasses:
 `from BasicClasses import Ray`
 
 ***
