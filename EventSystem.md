@@ -1,5 +1,8 @@
 ### Применение
-Класс импортируется из EventsSystem: `from EventsModule import EventSystem`
+Класс импортируется из EventsSystem: 
+```python 
+from EventsModule import EventSystem
+```
 
 ### Поля 
 * `events` - словарь событий. Ключ: [функции, принимающие одно и то же количество аргументов]
