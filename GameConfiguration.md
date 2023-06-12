@@ -3,4 +3,5 @@
 ### Применение
 Класс можно импортировать из ConfigClass: 
 '''python 
-from ConfigClass import GameConfiguration'''
+from ConfigClass import GameConfiguration
+'''
